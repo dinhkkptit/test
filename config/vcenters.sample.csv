@@ -1,0 +1,3 @@
+vcenter,credxml
+vc1.lab.local,C:\PowerCLI\VCReport\creds\vc1.xml
+vc2.lab.local,C:\PowerCLI\VCReport\creds\vc2.xml
